@@ -153,8 +153,14 @@ importers:
         specifier: ^0.1.0
         version: 0.1.0(github-slugger@2.0.0)(hast-util-to-jsx-runtime@2.3.6)(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-themes/core':
-        specifier: ^1.0.0
+        specifier: ^1.1.0
         version: 1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-themes/default':
+        specifier: ^1.0.1
+        version: 1.0.1
+      '@quartz-themes/obsidian':
+        specifier: ^1.0.1
+        version: 1.0.1
       ansi-truncate:
         specifier: ^1.4.0
         version: 1.4.0
@@ -1420,6 +1426,12 @@ packages:
     engines: {node: '>=22'}
     peerDependencies:
       preact: ^10.0.0
+
+  '@quartz-themes/default@1.0.1':
+    resolution: {integrity: sha512-TPkVo2/t3j25Cs1+lQrNat4am/Mk6kUk8D2d25xTb3cksvHpdfa138E0OtZviarlv3fizdY0ElLesyO23so6ng==}
+
+  '@quartz-themes/obsidian@1.0.1':
+    resolution: {integrity: sha512-bv6qk8OJYqpaW5Wto/X1AYTD9sl2YxeAVTOJcfmscQTY0uHYmQ38gj6E81Ft6HGSUzbifGlShMVLDgN/q45WAg==}
 
   '@shikijs/core@4.4.3':
     resolution: {integrity: sha512-QCR4q2ZO/ILJEuwiBMel4wdcTDb1JGwfjKTxPDF6x8ixOaluPrVqIn06C99AcRPhmYlBR56d/Fb+GN58GzExpg==}
@@ -3552,6 +3564,10 @@ snapshots:
     transitivePeerDependencies:
       - unified
       - vfile
+
+  '@quartz-themes/default@1.0.1': {}
+
+  '@quartz-themes/obsidian@1.0.1': {}
 
   '@shikijs/core@4.4.3':
     dependencies:

@@ -78,11 +78,7 @@ plugins:
     enabled: true
     order: 40
   - source: "@quartz-community/table-of-contents"
-    enabled: true
-    order: 50
-    layout:
-      position: left
-      priority: 30
+    enabled: false
   - source: "@quartz-community/crawl-links"
     enabled: true
     options:
@@ -102,6 +98,9 @@ plugins:
   - source: "@quartz-community/hard-line-breaks"
     enabled: true
     order: 90
+  - source: "./local-plugins/obsidian-toc"
+    enabled: true
+    order: 35
   - source: "@quartz-community/ox-hugo"
     enabled: false
     order: 91

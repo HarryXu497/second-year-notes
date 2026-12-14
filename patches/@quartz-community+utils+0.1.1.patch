@@ -1,0 +1,13 @@
+diff --git a/node_modules/@quartz-community/utils/dist/index.js b/node_modules/@quartz-community/utils/dist/index.js
+index 7024f8d..1402dc7 100644
+--- a/node_modules/@quartz-community/utils/dist/index.js
++++ b/node_modules/@quartz-community/utils/dist/index.js
+@@ -197,7 +197,7 @@ function transformLink(src, target, opts) {
+ }
+ function slugifyPath(s) {
+   return s.split("/").map(
+-    (segment) => segment.replace(/\s/g, "-").replace(/&/g, "-and-").replace(/%/g, "-percent").replace(/\?/g, "").replace(/#/g, "").replace(/[<>:"|*]/g, "").toLowerCase()
++    (segment) => segment.replace(/\s/g, "-").replace(/&/g, "-and-").replace(/%/g, "-percent").replace(/\?/g, "").replace(/#/g, "").replace(/[<>:"|*,]/g, "").toLowerCase()
+   ).join("/").replace(/\/$/, "");
+ }
+ function normalizeHastElement(rawEl, curBase, newBase) {
